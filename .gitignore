@@ -1,36 +1,36 @@
-# Dependências
+#Dependências
 node_modules/
 
-# Variáveis de ambiente / chaves privadas
+#Variaveis de ambiente / Chaves de API
 .env
 .env.local
-.env.*.local
+.env.*.local    
 
-# Builds locais
+#Builds Locais
 dist/
 build/
 
-# Logs
+#Logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Configurações locais da Vercel
+#Connfigurações locais do Vercel
 .vercel/
 
-# Arquivos do sistema
+#Arquivos do sistema
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Material interno do estúdio
+#Material interno do estúdio
 skill/
 skills/
 _skill/
 _skills/
 
-# Rascunhos e arquivos de trabalho internos
+#Rascunhos e arquivos de trabalho internos  
 drafts/
 rascunhos/
 references/
@@ -39,8 +39,12 @@ working/
 temp/
 tmp/
 
-# Arquivos grandes/editáveis que não precisam ir para o site
-*.kra
+#Arquivos grandes/editáveis que não precisam ir para o repositório
 *.psd
+*.kra
 *.afdesign
 *.blend
+
+#Pasta
+.agents
+
