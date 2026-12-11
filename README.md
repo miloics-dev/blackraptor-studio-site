@@ -27,3 +27,7 @@ python -m http.server 4173
 ## Placeholders
 
 Atualize os links de contato em `index.html` quando Instagram, email, GitHub e website oficiais estiverem definidos.
+
+## Licença
+
+Todos os direitos reservados. O código, os textos, as imagens e a identidade visual da BlackRaptor Studio estão disponíveis publicamente apenas para consulta; nenhuma permissão de uso, cópia, modificação ou distribuição é concedida. Veja [LICENSE](LICENSE).
